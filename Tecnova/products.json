@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "name": "Nova-X Keyboard",
+    "description": "Teclado mecánico con switches ópticos y RGB personalizable.",
+    "price": 189.99,
+    "image": "/Fotos/keynova.png"
+  },
+  {
+    "id": "2",
+    "name": "Titan Mouse",
+    "description": "Ratón ultra ligero con sensor de 26K DPI para máxima precisión.",
+    "price": 129.99,
+    "image": "/Fotos/raton.png"
+  },
+  {
+    "id": "3",
+    "name": "Apex Build",
+    "description": "PC de alto rendimiento configurado para gaming extremo.",
+    "price": 2499.00,
+    "image": "/Fotos/apex.png"
+  }
+]
